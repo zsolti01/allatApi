@@ -15,7 +15,7 @@ export default function Animals() {
   return (
     <>
         <Navbar />
-        <div>
+        <div className="row d-flex justify-content-center">
           {animals.map((item) => {
             return <AnimalCard imageUrl={item.imageUrl} name={item.name} description={item.description} alt={item.alt}/>
           })}
